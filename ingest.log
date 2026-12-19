@@ -1,0 +1,19 @@
+Reading county boundaries ...
+  3222 county polygons with geometry
+Reading SPC initpoint DBF ...
+  73458 records
+  sample: {'om': '192', 'yr': 1950, 'mo': 10, 'dy': 1, 'date': '1950-10-01', 'time': '21:00:00', 'tz': 3, 'st': 'OK', 'stf': 40, 'mag': 1, 'inj': 0, 'fat': 0, 'slat': 36.73, 'slon': -102.52, 'len': 15.8, 'wid': 10}
+Reading SPC aspath DBF + geometry ...
+  73458 track geometries
+  ... 20000 records joined
+  ... 40000 records joined
+  ... 60000 records joined
+Wrote /home/hatch/workspace/tornadowire/data/archive.json (23.4 MB)
+  records: 73458
+  join: {'direct': 73065, 'nearest': 379, 'unassigned': 14, 'no_coords': 0, 'nearest_max_deg': 0.16983243396814063}
+  counties with >=1 touchdown: 3045
+  additional path-only counties: 19
+  page-rule tornadoes: 13607
+  states in file: 53 ['AK', 'AL', 'AR', 'AZ', 'CA', 'CO', 'CT', 'DC', 'DE', 'FL', 'GA', 'HI', 'IA', 'ID', 'IL', 'IN', 'KS', 'KY', 'LA', 'MA', 'MD', 'ME', 'MI', 'MN', 'MO', 'MS', 'MT', 'NC', 'ND', 'NE', 'NH', 'NJ', 'NM', 'NV', 'NY', 'OH', 'OK', 'OR', 'PA', 'PR', 'RI', 'SC', 'SD', 'TN', 'TX', 'UT', 'VA', 'VI', 'VT', 'WA', 'WI', 'WV', 'WY']
+  years: 1950-2025
+  fatalities total: 6341, injuries total: 99311

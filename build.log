@@ -1,0 +1,17 @@
+  sitemap section core: 98 URLs
+  sitemap section states-counties: 3117 URLs
+  sitemap section events: 13607 URLs
+  sitemap section days: 556 URLs
+Build report:
+  archive records:        73458
+  event pages:            13607
+  county pages:           3064
+  state pages:            53
+  year pages:             76
+  on-this-day pages:      366
+  outbreak pages:         190
+  guide pages:            8
+  day pages (from launch):0
+  live alert pages:       0
+  join stats:             {'direct': 73065, 'nearest': 379, 'unassigned': 14, 'no_coords': 0, 'nearest_max_deg': 0.16983243396814063}
+Build complete: {'home': 1, 'alerts_index': 1, 'alert_pages_total': 0, 'today_page': 1, 'yesterday_page': 1, 'event_page': 13607, 'counties_index': 1, 'county_page': 3064, 'states_index': 1, 'state_page': 53, 'years_index': 1, 'year_page': 76, 'onthisday_index': 1, 'onthisday_page': 366, 'outbreaks_index': 1, 'outbreak_page': 190, 'guides_index': 1, 'guide_page': 8, 'about_page': 1, 'disclaimer_page': 1, 'privacy_page': 1, 'articles_index': 1, 'not_found': 1, 'pwa': 2, 'day_page': 0, 'alert_page': 0} | URLs in sitemaps: 17378 | pages+files: 17387

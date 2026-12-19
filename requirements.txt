@@ -1,0 +1,4 @@
+# TornadoWire has NO third-party dependencies.
+# The collector and generator run on the Python 3.11+ standard library
+# only, so there is nothing to install locally or in CI.
+# (make_icons.py is a one-time local tool and uses Pillow.)
