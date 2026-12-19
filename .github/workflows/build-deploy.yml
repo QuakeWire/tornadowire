@@ -48,6 +48,11 @@ jobs:
       - name: Build the static site into dist/
         run: python3 build.py
 
+      - name: Configure GitHub Pages (enable on first run)
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
       - name: Upload the site for GitHub Pages
         uses: actions/upload-pages-artifact@v3
         with:
