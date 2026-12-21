@@ -167,6 +167,7 @@ and the <a href="https://www.spc.noaa.gov">Storm Prediction Center</a>
 This site is not affiliated with NOAA. Figures are reproduced exactly
 as the agencies published them; if a source did not publish a number,
 this site does not invent one.</p>
+<p>Sister sites: <a href="https://quakewire.net/">QuakeWire</a> — earthquakes and severe weather alerts, and <a href="https://recallwire.net/">RecallWire</a> — every US food, drug, product and vehicle recall.</p>
 {ga_note()}<p class="small">Page generated {esc(build_stamp)} UTC. Data refreshes automatically every 30 minutes.</p>
 </div></footer>
 <script>
