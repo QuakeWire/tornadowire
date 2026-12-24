@@ -168,6 +168,7 @@ This site is not affiliated with NOAA. Figures are reproduced exactly
 as the agencies published them; if a source did not publish a number,
 this site does not invent one.</p>
 <p>Sister sites: <a href="https://quakewire.net/">QuakeWire</a> — earthquakes and severe weather alerts, and <a href="https://recallwire.net/">RecallWire</a> — every US food, drug, product and vehicle recall.</p>
+<p class="small"><a href="{root}privacy/index.html">Privacy</a> · <a href="{root}disclaimer/index.html">Disclaimer</a> · <a href="{root}about/index.html">About &amp; Sources</a></p>
 {ga_note()}<p class="small">Page generated {esc(build_stamp)} UTC. Data refreshes automatically every 30 minutes.</p>
 </div></footer>
 <script>
