@@ -1426,21 +1426,55 @@ on this site should ever delay anyone's response to a warning.</p>
          "the National Weather Service.",
          disclaimer, "disclaimer_page", section="core", freq="monthly")
 
+    if T.GA_ID:
+        analytics_section = """
+<h2>Google Analytics and cookies</h2>
+<p>This site uses Google Analytics 4 to measure traffic in aggregate:
+which pages are visited, how often, and in roughly what numbers. It
+is how the site's editor can tell which parts of the archive readers
+actually use.</p>
+<p>Google Analytics sets first-party cookies (the main one is called
+_ga and can last up to two years) and processes information including
+the pages you visit, your approximate location as derived from your
+IP address, your device and browser type, the site that referred you,
+and how long you spend on pages. Google Analytics 4 does not store
+your IP address. The data is used only in aggregate, to understand
+readership; no advertising features are enabled, the data is not
+sold, and it is never used to try to identify an individual
+visitor.</p>
+<p>You can opt out of Google Analytics by installing Google's
+<a href="https://tools.google.com/dlpage/gaoptout">opt-out browser
+add-on</a>, or by blocking or deleting cookies in your browser
+settings. Google's own handling of the data is described in
+<a href="https://policies.google.com/privacy">Google's privacy
+policy</a> and in
+<a href="https://policies.google.com/technologies/partner-sites">how
+Google uses information from sites that use its services</a>.</p>
+"""
+    else:
+        analytics_section = ('<p class="small">This site currently runs '
+                             'no analytics or advertising cookies.</p>')
     privacy = T.notice_box() + """
 <h1>Privacy</h1>
+<p class="small">Last updated December 24, 2026.</p>
 <p>TornadoWire is a static website. It has no accounts, no comments,
 no sign-ups and no contact forms, and it does not collect personal
 information from visitors.</p>
+<h2>Hosting</h2>
 <p>The site is hosted on GitHub Pages, which, like any web host,
 processes standard server logs (including IP addresses) to serve
-pages; see GitHub's privacy statement for how it handles that
-data.</p>
-""" + (T.ga_note() or '<p class="small">This site currently runs no '
-       'analytics or advertising cookies.</p>') + """
+pages; see
+<a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement">GitHub's
+privacy statement</a> for how it handles that data.</p>
+""" + analytics_section + """
+<h2>Links to other sites</h2>
 <p>Links on this site lead to official sources (NOAA, the National
 Weather Service, the Storm Prediction Center, the Census Bureau)
 and to sister sites in the same family. Those sites have their own
 privacy practices.</p>
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the updated version will be posted on
+this page with a new date at the top.</p>
 """
     emit("privacy/", "Privacy",
          "TornadoWire collects no personal information: no accounts, "
