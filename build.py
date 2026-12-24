@@ -1388,6 +1388,9 @@ Edited by Morgan Hill.</p>
 <a href="https://quakewire.net">QuakeWire</a> (earthquakes and
 severe weather) and <a href="https://recallwire.net">RecallWire</a>
 (US product recalls).</p>
+<h2>Contact</h2>
+<p>Corrections, questions and feedback:
+<a href="mailto:support@tornadowire.net">support@tornadowire.net</a>.</p>
 """
     emit("about/", "About TornadoWire",
          "What TornadoWire is, where its data comes from, how "
@@ -1472,6 +1475,9 @@ privacy statement</a> for how it handles that data.</p>
 Weather Service, the Storm Prediction Center, the Census Bureau)
 and to sister sites in the same family. Those sites have their own
 privacy practices.</p>
+<h2>Contact</h2>
+<p>Questions about this policy can be sent to
+<a href="mailto:support@tornadowire.net">support@tornadowire.net</a>.</p>
 <h2>Changes to this policy</h2>
 <p>If this policy changes, the updated version will be posted on
 this page with a new date at the top.</p>
